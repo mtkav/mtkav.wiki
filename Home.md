@@ -6,6 +6,6 @@
 [http://www.ccck6.com/index.html](http://www.ccck6.com/index.html)
 
 *********************************************************************
-每天看AV永久国际域名（需VPN访问）http://www.mtkav.com/
+每天看AV永久国际域名（需VPN访问）[https://www.mtkav.com/](https://www.mtkav.com/)
 
 查询最新网址发送任意内容到邮箱：mtkavcom@gmail.com
